@@ -1,0 +1,6 @@
+{
+  "name": "QueueLess — Pre-Visit AI Clinic Platform",
+  "description": "Pre-visit AI clinical intake, multilingual adaptive health interview, live queue orchestration, red-alert triage, and e-prescription platform for Indian hospitals.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

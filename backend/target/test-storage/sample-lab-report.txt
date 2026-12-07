@@ -1,0 +1,12 @@
+APEX DIAGNOSTICS LAB REPORT
+Patient: Rahul Sharma
+Age/Gender: 38 Y / Male
+Date: 2026-12-01
+-----------------------------------------
+Hemoglobin: 13.8 g/dL (Ref: 13.0-17.0)
+Fasting Glucose: 148 mg/dL (Ref: 70-100) [HIGH]
+HbA1c: 7.4 % (Ref: 4.0-5.6) [HIGH]
+Total Cholesterol: 215 mg/dL (Ref: <200) [HIGH]
+Creatinine: 0.9 mg/dL (Ref: 0.7-1.3)
+WBC Count: 7400 /uL (Ref: 4000-11000)
+Platelets: 245000 /uL (Ref: 150000-450000)
